@@ -3,7 +3,7 @@
 Paste Indian company numbers (CINs and LLPINs), one per line, and instantly see
 which are valid, what each one encodes, and exactly what is wrong with the rest.
 
-**Live:** see repository homepage / deployment link below.
+**Live:** https://cin-checker-eight.vercel.app.
 **Built for:** CAs, lawyers and business owners checking counterparty numbers in bulk.
 
 ## What it does
