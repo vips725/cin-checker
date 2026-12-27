@@ -17,8 +17,13 @@ reasons:
 
 Rather than fabricate a chat transcript — which would be dishonest and easy to
 spot — this folder contains a truthful record of how the project was actually
-built:
+built. Added after FileSure's email of 27 December 2026 asking for the chats
+as Markdown files in this folder:
 
+- [`chat-export.md`](./chat-export.md) — **start here.** Verbatim excerpt of
+  the actual build conversation (26 December 2026), with my own messages shown
+  in full and nothing reworded. Only messages about other personal projects
+  and private details from the same long conversation are omitted.
 - [`build-log.md`](./build-log.md) — the assignment as I understood it, the
   approach and stack, the design decision, the checks that were run, and the
   real AI mistakes I caught and fixed along the way. It is a summary/build
